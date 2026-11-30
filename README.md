@@ -1,20 +1,18 @@
 # Gesture-Controlled Robotic Hand
 
-A 3D-printed robotic hand that imitates the movement of a human hand. A sensor and a camera pick up the movement, and servo motors move the fingers to match. All fingers move.
+A university team project: a robotic arm and hand that replicates human hand movements in real time, using camera-based input and physical sensors.
 
-Built with a team as a university project. This repo documents the build and shows the demo.
+**Technical areas:** Gesture Recognition, Camera Input, Sensor Integration, Robotics, Automation.
 
-My role: 3D printing and assembling the hand.
+## My role
+I was part of the team and worked on the hardware and technical side of the build, including assembling the hand.
 
 ## Demo
 ![Robotic hand](6c6b6d2c-0c73-4ce8-8c07-8a8060af551a.jpeg)
 
 ## How it works
-- A sensor and a camera capture the movement of a human hand.
+- The system captures the movement of a human hand using camera input and physical sensors.
 - Servo motors pull tendon-style strings along the fingers, so the robotic hand copies the movement.
 
-## Build
-- 3D-printed hand and forearm, with servo motors in the forearm
-
 ## Author
-Malak Ismail, https://github.com/malak-ismail1
+Malak Ismail, https://github.com/Malak-Ismaill
