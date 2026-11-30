@@ -2,6 +2,8 @@
 
 A university team project: a robotic arm and hand that replicates human hand movements in real time, using camera-based input and physical sensors.
 
+Built in my first year of university, and completed in one month.
+
 **Technical areas:** Gesture Recognition, Camera Input, Sensor Integration, Robotics, Automation.
 
 ## My role
