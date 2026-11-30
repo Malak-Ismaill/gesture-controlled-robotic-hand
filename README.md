@@ -6,9 +6,6 @@ Built with a team as a university project. This repo documents the build and sho
 
 My role: 3D printing and assembling the hand.
 
-## Demo
-![Robotic hand](media/robotic-hand.jpg)
-
 ## How it works
 - A sensor and a camera capture the movement of a human hand.
 - Servo motors pull tendon-style strings along the fingers, so the robotic hand copies the movement.
