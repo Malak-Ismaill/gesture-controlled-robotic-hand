@@ -12,10 +12,6 @@ My role: 3D printing and assembling the hand.
 
 ## Build
 - 3D-printed hand and forearm, with servo motors in the forearm
-- Sensor: [to confirm]
-- Camera: [to confirm]
-- Microcontroller: [to confirm]
-- Hand design: [to confirm: own design or based on an open model, credit if so]
 
 ## Author
 Malak Ismail, https://github.com/malak-ismail1
